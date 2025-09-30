@@ -1,0 +1,4 @@
+Why do you think Solana has chosen during most of its history to use Typescript for Client side
+development?
+
+Solana uses TypeScript for clients because JavaScript developers already exist everywhere. Making everyone learn Rust just to build a UI would kill adoption. It's like how Stripe gives you API libraries in languages you know rather than forcing you to learn systems programming. The blockchain runs in Rust for speed and security, but TypeScript handles the frontend - same separation as any backend/frontend architecture. Millions of web devs can build on Solana immediately without learning a new language.
